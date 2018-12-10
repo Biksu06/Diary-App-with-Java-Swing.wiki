@@ -1,0 +1,1 @@
+![Welcome Screen](https://github.com/Biksu06/Diary-App-with-Java-Swing/blob/master/images/Welcome_screen.JPG)
