@@ -2,5 +2,5 @@ The project consists of a Diary App, written with Java Swing for creating the GU
 
 This project was done as part of an Object Oriented Programming with Java course at Laurea UAS.
 
-The intent was to put into practice the skills learned through the course and apply them to build a simple GUI.
+The purpose was to put into practice the skills learned through the course and apply them to build a simple GUI.
 
